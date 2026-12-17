@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Керамические плитки из Ирана и Индии</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Forum&amp;family=Montserrat:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<div class="page">
+  <header class="hero">
+    <video class="hero-video" src="img/video.mp4" autoplay muted loop playsinline></video>
+    <nav class="topbar">
+      <a class="logo" href="#">Керамика Востока</a>
+      <button class="burger" id="burger" type="button" aria-label="Меню" aria-expanded="false">☰</button>
+      <ul class="menu" id="menu">
+        <li><a href="#catalog-top">Каталог</a>
+          <ul class="submenu">
+            <li><a href="#catalog-top" data-country="Иран">Плитка из Ирана</a></li>
+            <li><a href="#catalog-top" data-country="Индия">Плитка из Индии</a></li>
+            <li><a href="#catalog-top" data-country="">Все плитки</a></li>
+          </ul>
+        </li>
+        <li><a href="#about">О нас</a>
+          <ul class="submenu">
+            <li><a href="#about">Преимущества</a></li>
+            <li><a href="#collections">Коллекции</a></li>
+            <li><a href="#faq">Вопросы и ответы</a></li>
+          </ul>
+        </li>
+        <li><a href="#contact">Контакты</a></li>
+      </ul>
+    </nav>
+    <div class="hero-inner">
+      <h1>Керамические плитки из Ирана и Индии</h1>
+      <p>Коллекции ручной и заводской работы — от классической персидской мозаики до современной индийской керамики.</p>
+      <a class="btn cta" href="#contact">Оставить заявку</a>
+    </div>
+  </header>
+  <section class="block" id="about">
+    <h2>Почему выбирают нас</h2>
+    <ul class="features">
+      <li><strong>Две страны</strong> Иранские и индийские мастерские в одном каталоге.</li>
+      <li><strong>Разные покрытия</strong> Глянцевые, матовые, полированные и структурные.</li>
+      <li><strong>Удобный подбор</strong> Поиск по названию, стране и коллекции.</li>
+      <li><strong>Консультация</strong> Поможем рассчитать количество для вашего проекта.</li>
+    </ul>
+  </section>
+  <div class="toolbar" id="catalog-top">
+    <input type="text" id="search-input" aria-label="Поиск" placeholder="Поиск по названию или коллекции…">
+    <select id="filter-country" aria-label="Страна">
+      <option value="">Страна: любая</option>
+      <option value="Иран">Иран</option>
+      <option value="Индия">Индия</option>
+    </select>
+    <select id="filter-collection" aria-label="Коллекция">
+      <option value="">Коллекция: любая</option>
+    </select>
+    <span class="count mono" id="result-count"></span>
+  </div>
+
+  <main>
+    <div id="loading" class="loading">Загружаем каталог…</div>
+    <div id="catalog" class="grid" hidden></div>
+    <div id="empty-state" class="empty-state" hidden>
+            <h2>Каталог пока пуст</h2>
+      <p>Добавьте первую плитку в панели администратора внизу страницы.</p>
+    </div>
+  </main>
+
+    <section class="block" id="collections">
+    <div class="block-head">
+      <h2>Коллекции</h2>
+      <div>
+        <button class="arrow" id="prev" type="button" aria-label="Назад">‹</button>
+        <button class="arrow" id="next" type="button" aria-label="Вперёд">›</button>
+      </div>
+    </div>
+    <div class="slider" id="slider">
+      <figure class="slide"><img src="img/tile1.svg" alt="Узор коллекции «Исфахан»" width="400" height="300"><figcaption>Исфахан</figcaption></figure>
+      <figure class="slide"><img src="img/tile2.svg" alt="Узор коллекции «Шираз»" width="400" height="300"><figcaption>Шираз</figcaption></figure>
+      <figure class="slide"><img src="img/tile3.svg" alt="Узор коллекции «Джайпур»" width="400" height="300"><figcaption>Джайпур</figcaption></figure>
+      <figure class="slide"><img src="img/tile4.svg" alt="Узор коллекции «Кашан»" width="400" height="300"><figcaption>Кашан</figcaption></figure>
+      <figure class="slide"><img src="img/tile5.svg" alt="Узор коллекции «Агра»" width="400" height="300"><figcaption>Агра</figcaption></figure>
+      <figure class="slide"><img src="img/tile6.svg" alt="Узор коллекции «Тебриз»" width="400" height="300"><figcaption>Тебриз</figcaption></figure>
+    </div>
+  </section>
+  <section class="block" id="faq">
+    <h2>Вопросы и ответы</h2>
+    <details><summary>Как заказать плитку?</summary><p>Оставьте заявку в форме ниже, и мы свяжемся с вами.</p></details>
+    <details><summary>Как рассчитать количество?</summary><p>Возьмите площадь поверхности и добавьте около 10% на подрезку.</p></details>
+    <details><summary>Есть ли доставка?</summary><p>Условия доставки уточняются при оформлении заявки.</p></details>
+  </section>
+  <section class="block contact" id="contact">
+    <h2>Оставить заявку</h2>
+    <form id="contact-form" action="https://formcarry.com/s/YOUR_FORM_ID" method="post">
+      <div class="form-grid">
+        <label>Имя <input type="text" name="name" autocomplete="name" required></label>
+        <label>Телефон <input type="tel" name="phone" autocomplete="tel" required></label>
+        <label class="field full">E-mail <input type="email" name="email" autocomplete="email" required></label>
+        <label class="field full">Комментарий <textarea name="message" rows="4"></textarea></label>
+      </div>
+      <label class="check"><input type="checkbox" name="agree" required> Согласен на обработку персональных данных</label>
+      <button class="btn" type="submit">Отправить</button>
+      <p class="form-msg" id="contact-msg" aria-live="polite"></p>
+    </form>
+  </section>
+  <footer>
+    <span>© Керамические плитки из Ирана и Индии</span>
+    <button id="admin-toggle" type="button">Панель администратора</button>
+  </footer>
+  <section id="admin-panel" hidden>
+    <h2 id="form-title">Добавить плитку</h2>
+    <p class="hint">Заполните карточку товара — она появится в каталоге (данные сохраняются в этом браузере).</p>
+
+    <form id="product-form">
+      <div class="form-grid">
+        <div class="field full">
+          <label for="f-image">Фотография плитки</label>
+          <div class="image-drop">
+            <div id="image-preview-wrap"><div class="ph"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z" fill="none"/><path d="M4 5a1 1 0 00-1 1v12a1 1 0 001 1h16a1 1 0 001-1V6a1 1 0 00-1-1H4zm0 2h16v7.6l-3.3-3.3a1 1 0 00-1.4 0L13 17.6l-2.3-2.3a1 1 0 00-1.4 0L4 20.6V7zm3 1.5a2 2 0 100 4 2 2 0 000-4z"/></svg></div></div>
+            <div class="drop-text">JPG/PNG, автоматически сжимается<br><input type="file" id="f-image" accept="image/*"></div>
+          </div>
+        </div>
+        <div class="field">
+          <label for="f-name">Название плитки / коллекции</label>
+          <input type="text" id="f-name" required placeholder="Например: Мозаика Ниаваран">
+        </div>
+        <div class="field">
+          <label for="f-collection">Коллекция</label>
+          <input type="text" id="f-collection" required placeholder="Например: Исфахан">
+        </div>
+        <div class="field">
+          <label for="f-country">Страна происхождения</label>
+          <select id="f-country">
+            <option value="Иран">Иран</option>
+            <option value="Индия">Индия</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-size">Размер</label>
+          <input type="text" id="f-size" placeholder="Например: 30×30 см">
+        </div>
+        <div class="field">
+          <label for="f-finish">Покрытие</label>
+          <select id="f-finish">
+            <option value="Глянцевый">Глянцевый</option>
+            <option value="Матовый">Матовый</option>
+            <option value="Полированный">Полированный</option>
+            <option value="Структурный">Структурный</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-price">Цена (необязательно)</label>
+          <input type="text" id="f-price" placeholder="Например: 1 200 ₽/м²">
+        </div>
+        <div class="field full">
+          <label for="f-description">Описание</label>
+          <textarea id="f-description" placeholder="Особенности узора, техника изготовления, рекомендации по применению…"></textarea>
+        </div>
+      </div>
+      <div class="form-actions">
+        <button type="submit" class="btn" id="submit-btn">Добавить в каталог</button>
+        <button type="button" class="btn secondary" id="cancel-edit" hidden>Отменить редактирование</button>
+      </div>
+      <p id="form-msg" class="form-msg"></p>
+    </form>
+
+    <div id="admin-list">
+      <h3>Все товары (<span id="admin-count">0</span>)</h3>
+      <div id="admin-rows"></div>
+    </div>
+  </section>
+
+
+</div>
+<div class="modal-overlay" id="modal-overlay" hidden>
+  <div class="modal" id="modal"></div>
+</div>
+</body>
+</html>
