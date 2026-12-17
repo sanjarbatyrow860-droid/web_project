@@ -19,7 +19,7 @@ const seed = [
         description: "",
         finish: row[4],
         id: "seed" + index,
-        image: "img/tile" + (index + 1) + ".svg",
+        image: "img/tile" + (index + 1) + ".png",
         name: row[0],
         price: "",
         size: row[3]
@@ -43,7 +43,7 @@ function make(tag, className, text) {
 
 function makeImage(src, className, alt) {
     const node = make("img", className);
-    node.src = src || "img/tile1.svg";
+    node.src = src || "img/tile1.png";
     node.alt = alt;
     return node;
 }
