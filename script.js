@@ -363,6 +363,22 @@ document.addEventListener("keydown", function (event) {
     }
 });
 
+function limitInput(selector, pattern) {
+    find(selector).oninput = function (event) {
+        event.target.value = event.target.value.replace(pattern, "");
+    };
+}
+
+limitInput("#contact-form [name=name]", /[^A-Za-zА-Яа-яЁё\s'\-]/g);
+find("#contact-form [name=phone]").oninput = function (event) {
+    const raw = event.target.value;
+    const plus = raw.trim().startsWith("+");
+    event.target.value = (
+        (plus ? "+" : "")
+        + raw.replace(/[^0-9\s\-()]/g, "")
+    );
+};
+
 load();
 find("#loading").hidden = true;
 refresh();
