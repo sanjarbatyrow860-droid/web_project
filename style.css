@@ -208,8 +208,7 @@ footer{
 [hidden]{ display:none !important; }
 
 /* ---------- Шапка с видео и меню (mobile-first) ---------- */
-.hero{position:relative;margin:0 -24px 40px;padding:0 24px 64px;background:var(--indigo);color:var(--bg-soft);text-align:center}
-.hero-video{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;opacity:.35}
+.hero{position:relative;margin:0 -24px 40px;padding:0 24px 64px;background:linear-gradient(135deg,var(--indigo-deep) 0%,var(--indigo) 55%,var(--turquoise) 100%);color:var(--bg-soft);text-align:center}
 .topbar{position:relative;z-index:5;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;padding:14px 0}
 .logo{font-family:'Forum',serif;font-size:1.5rem;text-decoration:none}
 .burger{font-size:1.6rem}
