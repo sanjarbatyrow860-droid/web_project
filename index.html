@@ -100,8 +100,8 @@
             <h2>Оставить заявку</h2>
             <form id="contact-form" action="https://formcarry.com/s/6BkN61_3LJv" method="post">
                 <div class="form-grid">
-                    <label>Имя <input type="text" name="name" autocomplete="name" required></label>
-                    <label>Телефон <input type="tel" name="phone" autocomplete="tel" required></label>
+                    <label>Имя <input type="text" name="name" autocomplete="name" maxlength="50" pattern="[A-Za-zА-Яа-яЁё\s\-']{2,50}" title="Только буквы, пробел, дефис и апостроф" required></label>
+                    <label>Телефон <input type="tel" name="phone" autocomplete="tel" inputmode="tel" maxlength="18" pattern="\+?[0-9\s\-()]{10,18}" title="Только цифры, пробелы, скобки, дефис и + в начале (10–18 символов)" placeholder="+7 900 123-45-67" required></label>
                     <label class="field full">E-mail <input type="email" name="email" autocomplete="email" required></label>
                     <label class="field full">Комментарий <textarea name="message" rows="4"></textarea></label>
                 </div>
